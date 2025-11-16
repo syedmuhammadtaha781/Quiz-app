@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    flex-direction: column;
+    border: 0.5em solid black;
+    padding: 1em;
+}
+.container>h1{
+    color: blue;
+    border-bottom: 0.1em solid black;
+}
+.container>button{
+    background-color: green;
+    padding: 0.5em;
+    color: #fff;
+    border: none;
+    border-radius: 0.5em;
+}
+.inner-container{
+    display: flex;
+    gap: 2em;
+    flex-direction: column;
+}
+.inner-container>div{
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
